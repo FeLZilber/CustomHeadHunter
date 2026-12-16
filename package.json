@@ -20,7 +20,7 @@
     "test:e2e": "next build && playwright test"
   },
   "dependencies": {
-    "next": "^16.4.6",
+    "next": "^16.5.1",
     "next-auth": "^4.24.15",
     "pg": "^8.23.1",
     "react": "^19.3.1",
